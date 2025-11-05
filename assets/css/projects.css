@@ -1,0 +1,147 @@
+/*=============== PROJECTS ===============*/
+.projects {
+    padding: 6rem 0;
+    background: var(--body-color);
+}
+
+.projects__container {
+    overflow: initial;
+}
+
+.projects-swiper {
+    margin: 2rem 0 4rem;
+}
+
+.project__card {
+    position: relative;
+    background: var(--container-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .1);
+    transition: all 0.4s ease-in-out;
+    overflow: hidden;
+}
+
+.project__label {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--first-color);
+    color: var(--white-color);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: var(--smaller-font-size);
+    font-weight: var(--font-medium);
+}
+
+.project__img {
+    width: 180px;
+    margin-bottom: 1.5rem;
+    transition: 0.4s;
+}
+
+.project__title {
+    font-size: var(--h3-font-size);
+    color: var(--title-color);
+    margin-bottom: 0.75rem;
+}
+
+.project__description {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+.project__tags {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.project__tag {
+    background: var(--container-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: var(--smaller-font-size);
+    color: var(--first-color);
+    border: 1px solid var(--first-color);
+}
+
+.project__button {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    background: var(--first-color);
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    color: var(--white-color);
+    font-weight: var(--font-medium);
+    transition: 0.4s;
+}
+
+.project__button i {
+    font-size: 1.25rem;
+    transition: 0.4s;
+}
+
+/* Hover effects */
+.project__card:hover {
+    transform: translateY(-0.5rem);
+}
+
+.project__card:hover .project__img {
+    transform: scale(1.05);
+}
+
+.project__button:hover {
+    background: var(--first-color-alt);
+}
+
+.project__button:hover i {
+    transform: translateX(0.25rem);
+}
+
+/* Swiper styles */
+.swiper-pagination {
+    position: initial;
+    margin-top: 2.5rem;
+}
+
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: var(--container-color);
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    width: 24px;
+    background-color: var(--first-color);
+    border-radius: 5px;
+}
+
+/* Breakpoints */
+@media screen and (max-width: 320px) {
+    .project__card {
+        padding: 1.5rem;
+    }
+    
+    .project__img {
+        width: 130px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .projects__container {
+        width: 700px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .projects__container {
+        width: 800px;
+    }
+}

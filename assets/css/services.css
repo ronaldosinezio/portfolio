@@ -1,0 +1,66 @@
+/*--------------------servicos------------------*/
+.service__container{
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  padding-top: 1rem;
+}
+
+.service__content{
+  position: relative;
+  color: var(--title-color);
+  background: var(--container-color);
+  border-radius: 1rem;
+  padding: 1.5rem 0 1rem 0;
+  text-align: center;
+  overflow: hidden;
+  border: 3px solid var(--title-color);
+  box-shadow: 0 0 10px var(--first-color);
+}
+#service-icon{
+  font-size: 4rem;
+  color: var(--first-color);
+}
+
+.service__img{
+  width: 90px;
+  transition: .3s;
+}
+
+.service__subtitle,
+.service__price{
+  display: block;
+}
+
+.service__subtitle{
+  font-size: var(--smaller-font-size);
+  margin-bottom: var(--mb-0-5);
+}
+
+.service__title,
+.service__price{
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+  font-size: var(--normal-font-size);
+}
+
+.service__button{
+  display: inline-flex;
+  padding: .5rem;
+  border-radius: .25rem .25rem .75rem .25rem;
+  position: absolute;
+  right: -3rem;
+  bottom: 0;
+}
+
+.service__icon{
+  font-size: 1.25rem;
+  color: var(--title-color);
+}
+
+.service__content:hover .service__img{
+  transform: translateY(-.5rem);
+}
+
+.service__content:hover .service__button{
+  right: 0;
+}

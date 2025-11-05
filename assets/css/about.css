@@ -1,0 +1,32 @@
+/*-----------About---------------*/
+.about__container{
+  row-gap: 2rem;
+}
+.about__data{
+  text-align: center;
+}
+.about__description{
+  margin-bottom: var(--mb-2);
+}
+.about__img{
+  width: 250px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border: 5px solid var(--first-color);
+  border-radius:50%;
+  box-shadow: none;
+  justify-self: center;
+  animation: floating 2s ease-in-out infinite;
+  transition: .4s;
+}
+
+.about__img:hover {
+  background: #026778 !important;
+  box-shadow: none !important;
+}
+
+@media screen and (max-width: 576px) {
+  .about__img {
+    width: 200px;
+  }
+}
